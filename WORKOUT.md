@@ -55,7 +55,7 @@ scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
 - [ ] C2: Incline Dumbbell Curl — 3x10 (45s) · *arms hang behind, no swinging*
 - [ ] D: Overhead Cable Triceps Extension — 3x12 (45s) · *elbows tight, deep stretch*
 - [ ] Core: Ab Wheel Rollout 3x8 · Suitcase Carry 2x30s/side [creative pick]
-- [ ] Cardio — 8 min
+- [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
 ## Tuesday · Lower A (Pause Squat heavy 3-5) — ~45 min (trimmed: get in, squat heavy, get out)
 
@@ -67,13 +67,13 @@ scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
 - [ ] D: Sled Push — 4x20 yd (60s) · *low grip, drive the legs* [creative pick]
 - [ ] E: Standing Calf Raise (machine) — 3x12 (45s) · *full stretch, big pause*
 - [ ] Core: Cable Crunch 3x12 · Dead Bug 3x10/side
-- [ ] Cardio — 8 min
+- [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
 ## Wednesday · Core + Cardio — ~40 min
 
 - Warmup (5 min, rotates each refresh): Scap Push-Up, 90/90 Hip Switch, Thread the Needle, Dead Bug — one set each
 - Core circuit, 3 rounds (15s/60s rests): Plank Up-Down 10 · Russian Twist 12/side · Reverse Crunch 12 · V-Sit Flutter Kicks 20s
-- Cardio — 20 min steady or 4x (3 min hard / 2 min easy) on the rower
+- Cardio — 20 min steady or 4x (3 min hard / 2 min easy) on the rower · **Cardio log:** — machine · — min · — cals/distance
 
 ## Thursday · Upper B (Heavy Row 4x5) — ~47 min
 
@@ -86,7 +86,7 @@ scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
 - [ ] E1: Weighted Push-Up (plate on back) — 3x12 · *chest to an inch off the floor*
 - [ ] E2: Spider Curl (EZ bar on incline bench) — 3x10 (45s) · *chest on pad, strict*
 - [ ] Core: Cable Woodchop (low-to-high) 3x10/side · Stir-the-Pot Plank 3x8 circles/side
-- [ ] Cardio — 8 min
+- [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
 ## Friday · Lower B (Heavy Hip Thrust 4x8-10) — ~45 min
 
@@ -97,7 +97,7 @@ scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
 - [ ] C: Single-Leg Romanian Deadlift (DB) — 3x8/side (45s) · *soft knee, square hips*
 - [ ] D: Seated Calf Raise — 3x15 (45s) · *full stretch, hard pause*
 - [ ] Core: Waiter Carry 2x30s/side [creative pick] · Bird Dog Row (light DB) 3x8/side
-- [ ] Cardio — 8 min: bike/treadmill OR EMOM (odd: 12 cal bike · even: 10 bodyweight squats)
+- [ ] Cardio — 8 min: bike/treadmill OR EMOM (odd: 12 cal bike · even: 10 bodyweight squats) · **Cardio log:** — machine/EMOM · — min · — cals/distance
 
 ## Saturday · Core + Cardio (optional 2nd session) — ~40 min
 
@@ -145,6 +145,17 @@ weight.*
 | 2026-10-30 | Barbell RDL | 115 lbs x 8 reps | Week 7 — matches 9/24 exactly; 2nd session at 115x8, move to 125 |
 | 2026-11-10 | Incline Barbell Bench Press | 135 lbs x 4 reps | Week 9 — +20 lbs over 9/28 baseline (entered as "4 x 135", fields transposed) |
 | 2026-11-16 | Incline Barbell Bench Press | 115 lbs x 5 reps | Week 10 — dropped from 135x4 to own all 5x5 sets clean |
+
+---
+
+## Cardio Tracker
+
+*Every cardio session logged from the "Cardio log:" lines (added 2026-11-28 at
+Grant's request) — machine, minutes, and calories or distance. Goal: more output
+in the same time, same machine. Append-only; carries over across refreshes.*
+
+| Date | Day | Machine/Mode | Minutes | Output (cals or distance) | Notes |
+|------|-----|--------------|---------|---------------------------|-------|
 
 ---
 
