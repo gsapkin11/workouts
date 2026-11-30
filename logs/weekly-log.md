@@ -524,3 +524,35 @@ never logged — leaves the slot with no baseline.
 **Patterns:** Tuesday missed 6 of the last 7 weeks. Thursday back to
 zero after the wk-8 recovery. Push phase closes: Mon + Fri are rocks,
 Tue + Thu decide every week. Peak (wks 11-12) starts Nov 23.
+
+---
+
+## Week ending 2026-11-29 — WEEK 11 OF 12 · Peak phase
+
+**Scoreboard: Week 11 of 12 · Peak (heavy 3-5) · Lifts 3/4 — SAVED ·
+Core/Cardio 1/1-2 ✓ · streak: 1**
+
+*First week on the peak program (DB bench, pause squat, chest-supported
+row, heavy hip thrust) and the new-exercise cycle.*
+
+| Day | Completed | Skipped | Completion |
+|-----|-----------|---------|------------|
+| Mon · Upper A | DB bench 4x3-5, landmine press (debut ✓), inverted rows, Y-raises, incline curls, OH triceps, ab wheel | Suitcase carry, cardio | 7/9 (78%) |
+| Tue · Lower A | PAUSE SQUAT 4x3-5, walking lunges, back extensions, calves, cable crunch, dead bugs, cardio | Leg press, sled push | 7/9 (78%) |
+| Wed · Core+Cardio | — | Everything | 0/5 |
+| Thu · Upper B | HEAVY ROW 4x5, chin-ups, face pulls, DB shrugs, weighted push-ups, spider curls | Arnold press, core, cardio | 6/10 (60%) |
+| Fri · Lower B | — | Everything (hip thrust baseline unclaimed) | 0/10 |
+| Sat · Core+Cardio (opt) | Full core circuit | 20-min cardio | 4/5 (80%) ✓ |
+
+**Overall:** 24/48 (50%) — best week since week 2. FIRST SAVED WEEK
+SINCE WEEK 6. Tuesday done back-to-back after missing 6 of 7. Thursday
+first completed since week 8. Friday missed for the first time in a
+month (perfect-Friday streak ends at 3).
+
+**Top sets:** none written down (all three heavy slots performed —
+pause squat, DB bench, chest-supported row — but no numbers). Cardio
+log lines were added mid-week (11/28); none filled yet.
+
+**Patterns:** the attendance problem flipped — Tue/Thu showed up, Fri
+didn't. Lift trend: 2 → 1 → 2 → 2 → 3. One week left: hip thrust
+baseline and any written-down PR would close the block strong.

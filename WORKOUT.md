@@ -33,15 +33,15 @@ scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
 ## WARMUP (~7 min — thoracic block of 3 first, then 4 double-duty rotating moves; everything rotates WEEKLY, golf-mobility emphasis)
 
 **THORACIC BLOCK (every week, do first — drills rotate weekly; gentle range, never into sharp pain):**
-- [ ] Seated Chair T-Spine Extension — 8 slow reps · *hands behind head, arch over the backrest*
-- [ ] Side-Lying Windmill — 6/side · *knees stacked at 90°, top arm sweeps a slow full circle*
-- [ ] Prayer Stretch on Bench — 30s · *elbows on bench, chest drops through*
+- [ ] Foam Roller T-Spine Extension — 8 slow reps · *roller across mid-back, extend at 2-3 spots*
+- [ ] Peanut/Tennis-Ball T-Spine Press (TPI) — 30s at 3-4 spots · *gentle crunch-and-extend, move up*
+- [ ] Cat-Cow (slow) — 10 · *segment the spine, extra pause in the arch*
 
 **Rotating moves (4, each covers double duty):**
-- [ ] Wall Slide — 10 · *back flat on wall, slide arms overhead* (shoulders, chest, posture)
-- [ ] World's Greatest Stretch — 4/side · *lunge, elbow inside foot, rotate up, rock back* (hips + hamstrings + t-rotation — golf)
-- [ ] Cossack Squat — 6/side · *sink over one leg, other straight* (quads, adductors, hips)
-- [ ] Glute Bridge March — 8/side · *hips up level, march* (glutes, core)
+- [ ] Scap Push-Up — 10 · *plank, arms locked, pinch and spread the blades* (shoulders, chest)
+- [ ] Walking Lunge with Twist — 6/side · *rotate over the front leg* (quads + hips + t-rotation — golf)
+- [ ] Squat-to-Stand with Reach — 8 · *grab toes, deep squat, stand and reach* (hamstrings, hips)
+- [ ] Single-Leg Glute Bridge — 8/side · *hips level, squeeze at top* (glutes, core)
 
 ---
 
