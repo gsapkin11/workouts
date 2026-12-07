@@ -556,3 +556,29 @@ log lines were added mid-week (11/28); none filled yet.
 **Patterns:** the attendance problem flipped — Tue/Thu showed up, Fri
 didn't. Lift trend: 2 → 1 → 2 → 2 → 3. One week left: hip thrust
 baseline and any written-down PR would close the block strong.
+
+---
+
+## Week ending 2026-12-06 — WEEK 12 OF 12 · Peak phase · FINAL WEEK
+
+**Scoreboard: Week 12 of 12 · Peak (heavy 3-5) · Lifts 2/4 — MISSED ·
+Core/Cardio 0/1-2 · streak ends at 1**
+
+*Logged by the Dec 6 end-of-block review (pages reset afterward by the
+Sunday-night recap).*
+
+| Day | Completed | Skipped | Completion |
+|-----|-----------|---------|------------|
+| Mon · Upper A | DB bench 4x3-5, landmine press, inverted rows, curls, triceps, ab wheel | Y-raise, carry, cardio | 6/9 (67%) |
+| Tue · Lower A | — | Everything | 0/9 |
+| Wed · Core+Cardio | — | Everything | 0/5 |
+| Thu · Upper B | EVERYTHING — 10/10 (100%) 🏆 incl. ROW 160x8 | — | 10/10 |
+| Fri · Lower B | — | Everything (hip thrust never baselined) | 0/10 |
+| Sat · Core+Cardio (opt) | — | — | not done |
+
+**Top set:** Chest-Supported Row **160x8** (12/5) — +2 reps over the
+10/19 baseline (160x6). The block's final PR, and Thursday's first
+100% session ever.
+
+**BLOCK CLOSED.** 12-week lift tally: 2,3,2,2,1,3,2,1,2,2,3,2 —
+0 perfect, 3 saved, avg 2.1/4. Full review in the end-of-block report.

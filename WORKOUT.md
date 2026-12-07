@@ -145,6 +145,7 @@ weight.*
 | 2026-10-30 | Barbell RDL | 115 lbs x 8 reps | Week 7 — matches 9/24 exactly; 2nd session at 115x8, move to 125 |
 | 2026-11-10 | Incline Barbell Bench Press | 135 lbs x 4 reps | Week 9 — +20 lbs over 9/28 baseline (entered as "4 x 135", fields transposed) |
 | 2026-11-16 | Incline Barbell Bench Press | 115 lbs x 5 reps | Week 10 — dropped from 135x4 to own all 5x5 sets clean |
+| 2026-12-05 | Chest-Supported Row | 160 lbs x 8 reps | Week 12 — +2 reps over 10/19 baseline (160x6); final PR of the block |
 
 ---
 
