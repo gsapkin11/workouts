@@ -33,15 +33,15 @@ scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
 ## WARMUP (~7 min — thoracic block of 3 first, then 4 double-duty rotating moves; everything rotates WEEKLY, golf-mobility emphasis)
 
 **THORACIC BLOCK (every week, do first — drills rotate weekly; gentle range, never into sharp pain):**
-- [ ] Foam Roller T-Spine Extension — 8 slow reps · *roller across mid-back, extend at 2-3 spots*
-- [ ] Peanut/Tennis-Ball T-Spine Press (TPI) — 30s at 3-4 spots · *gentle crunch-and-extend, move up*
-- [ ] Cat-Cow (slow) — 10 · *segment the spine, extra pause in the arch*
+- [ ] Wall-Supported T-Spine Extension — 8 slow reps · *hands on wall, drop chest through, hold 2s*
+- [ ] Foam Roller Angels — 10 slow sweeps · *lie lengthwise on roller, arms sweep hips to overhead*
+- [ ] Thread the Needle with Hold — 20s/side · *arm slides under and through, breathe*
 
 **Rotating moves (4, each covers double duty):**
-- [ ] Scap Push-Up — 10 · *plank, arms locked, pinch and spread the blades* (shoulders, chest)
-- [ ] Walking Lunge with Twist — 6/side · *rotate over the front leg* (quads + hips + t-rotation — golf)
-- [ ] Squat-to-Stand with Reach — 8 · *grab toes, deep squat, stand and reach* (hamstrings, hips)
-- [ ] Single-Leg Glute Bridge — 8/side · *hips level, squeeze at top* (glutes, core)
+- [ ] Band Pull-Apart — 15 · *pull band to chest, squeeze blades* (shoulders, posture)
+- [ ] Spiderman Lunge with T-Rotation — 5/side · *hand inside foot, rotate up* (hips + hamstrings + t-rotation — golf)
+- [ ] Lateral Lunge — 6/side · *sit into one hip, other leg straight* (quads, adductors)
+- [ ] Fire Hydrant — 10/side · *knee out to the side, hips level* (glutes, hip rotation)
 
 ---
 
@@ -77,7 +77,7 @@ scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
 
 ## Thursday · Upper B (Heavy Row 4x5) — ~47 min
 
-- [ ] A: **Chest-Supported Row (T-bar or machine)** (HEAVY PULL slot) — 4x5 (90s) · **Top set:** — lbs x — reps *(last: 160x6 on 10/19 — heavy 5s at 170+)*
+- [ ] A: **Chest-Supported Row (T-bar or machine)** (HEAVY PULL slot) — 4x5 (90s) · **Top set:** — lbs x — reps *(last: 160x8 on 12/5 — PR, beat it)*
     - *Chest glued to the pad, pull to lower ribs, no body English*
 - [ ] B: Chin-Up — 3 x max reps (60s) · *1 in the tank* *(write the reps down this time!)*
 - [ ] C: Arnold Press (seated) — 3x8-10 (60s) · *rotate out as you press*
