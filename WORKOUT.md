@@ -1,11 +1,11 @@
-# 4-DAY LIFTING SPLIT + CORE/CARDIO — 12-WEEK PROGRAM
+# 4-DAY LIFTING SPLIT + CORE/CARDIO — 8-WEEK RUN (second block)
 
-*Last updated: 2026-11-22 · Canonical copy lives in Notion ("💪🏽 Workouts" dashboard + one sub-page per day); this file is the version history.*
+*Last updated: 2026-12-07 · Canonical copy lives in Notion ("💪🏽 Workouts" dashboard + one sub-page per day); this file is the version history.*
 
-**Goal:** Stronger + visibly leaner — 12-week block Sep 14 → Dec 6
-**The week:** Mon Upper A · Tue Lower A · Wed Core/Cardio · Thu Upper B · Fri Lower B · Sat Core/Cardio (optional 2nd) · Sun rest | ~45 min per session
+**Goal:** Strength + leanness (Grant, 11/26) — beat the September numbers, same body weight, more definition
+**The run:** Mon 2026-12-07 → Sun 2027-02-01 · Mon Upper A · Tue Lower A · Wed Core/Cardio · Thu Upper B · Fri Lower B · Sat Core/Cardio (optional 2nd) · Sun rest | ~45 min per session
 **Scoring:** 4 lifts = perfect week · 3 = saved week · legs never slip twice in a row · Core/Cardio target 1-2x
-**Phase:** Week 11-12 · PEAK — heavy 3-5 on the heavy slots (row 4x5, hip thrust 4x8-10); final PRs vs September baselines
+**Phase:** Weeks 1-2 · BASELINE — 4x6 with 2 in the tank (chin-ups 4x6-8); log all four top sets
 
 **Notion structure:** main page = minimal tab list (one italic phase line + page tabs) with child pages per weekday plus Warmup and The 12-Week Plan.
 
@@ -15,18 +15,18 @@
 
 | Day | Slot | Current variation | Rotation pool |
 |-----|------|-------------------|---------------|
-| Mon | PRESS | Flat Dumbbell Bench Press | flat/incline barbell, DB bench |
-| Tue | SQUAT (back-rack only) | Pause Back Squat | back, box, pause, tempo squat |
-| Thu | PULL | Chest-Supported Row (4x5) | chin-up, heavy lat pulldown, chest-supported row |
-| Fri | HINGE | Barbell Hip Thrust heavy (4x8-10) | RDL, trap bar deadlift, heavy hip thrust |
+| Mon | PRESS | Barbell Bench Press | flat/incline barbell, DB bench |
+| Tue | SQUAT (back-rack only) | Back Squat | back, box, pause, tempo squat |
+| Thu | PULL | Chin-Up (4x6-8) | chin-up, heavy lat pulldown, chest-supported row |
+| Fri | HINGE | Barbell RDL | RDL, trap bar deadlift, heavy hip thrust |
 
-PEAK rotation logic: each slot avoids its previous two cycles — DB bench
-(last: 60x6 twice → 65s for 3-5), pause squat (last: 135x6 → 145-155),
-chest-supported row (last: 160x6 → heavy 5s at 170+), heavy hip thrust
-(never logged — set the baseline). Accessories lean NEW this cycle per
-Grant's 11/21 request: landmine press, inverted row, sled push, walking
-lunge, leg press, Arnold press, weighted push-up, spider curl, med-ball
-scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
+All four slots open the run on their ORIGINAL September lifts, so every
+top set is a direct shot at a block-1 number: bench 155x4 (9/14), back
+squat 135x8 (9/15), chin-up BW x5 (9/24), RDL 115x8 (twice — load 125).
+Accessories are almost entirely new (novelty rule, 11/21): Meadows rows,
+close-grip bench, hack squats, backward sled drags, single-arm pulldowns,
+OHP, cable flys, landmine rainbows, good mornings. Phases: wks 1-2
+baseline 4x6 · wks 3-6 build 4x4-6 · wks 7-8 peak heavy 3-5.
 
 ---
 
@@ -45,68 +45,69 @@ scoop toss, single-leg RDL, ab wheel, suitcase/waiter carries.
 
 ---
 
-## Monday · Upper A (DB Bench heavy 3-5) — ~45 min
+## Monday · Upper A (Barbell Bench 4x6) — ~45 min
 
-- [ ] A: **Flat Dumbbell Bench Press** (HEAVY PRESS slot) — 4x3-5 (2.5 min) · **Top set:** — lbs x — reps *(last: 60s x 6 on 10/22 — per DB; 65s for 3-5)*
-    - *Deep stretch, press up and slightly in — you've done 60x6 twice, time for the 65s*
-- [ ] B1: Half-Kneeling Landmine Press — 3x8/side · *press up and slightly across* [creative pick]
-- [ ] B2: Inverted Row (bar in rack) — 3x8-10 (60s) · *body straight, chest to bar*
-- [ ] C1: Cable Y-Raise — 3x12-15 · *light, out and up into a Y*
-- [ ] C2: Incline Dumbbell Curl — 3x10 (45s) · *arms hang behind, no swinging*
-- [ ] D: Overhead Cable Triceps Extension — 3x12 (45s) · *elbows tight, deep stretch*
-- [ ] Core: Ab Wheel Rollout 3x8 · Suitcase Carry 2x30s/side [creative pick]
+- [ ] A: **Barbell Bench Press** (HEAVY PRESS slot) — 4x6 (2 min) · **Top set:** — lbs x — reps *(last barbell bench: 155x4 on 9/14 — own 6s at 135-145)*
+    - *Bar to mid-chest, touch and drive, 2 in the tank*
+- [ ] B1: Incline Dumbbell Press — 3x10 · *30° bench, deep stretch*
+- [ ] B2: Meadows Row (landmine) — 3x10/side (60s) · *row the sleeve to the hip* [creative pick]
+- [ ] C1: Machine Lateral Raise — 3x12-15 · *slow up, slower down*
+- [ ] C2: Hammer Curl — 3x10 (45s) · *neutral grip, elbows pinned*
+- [ ] D: Close-Grip Bench Press — 3x8 (60s) · *elbows tucked, triceps press*
+- [ ] Core: Hanging Leg Raise 3x10 · Plank Pull-Through 3x8/side
 - [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
-## Tuesday · Lower A (Pause Squat heavy 3-5) — ~45 min (trimmed: get in, squat heavy, get out)
+## Tuesday · Lower A (Back Squat 4x6) — ~45 min
 
-- [ ] A: **Pause Back Squat** (HEAVY SQUAT slot) — 4x3-5 (2.5 min) · **Top set:** — lbs x — reps *(last pause squat: 135x6 on 10/21 — 3-5s at 145-155)*
-    - *1-second dead stop at the bottom, drive up hard — final PRs of the block*
-- [ ] B1: Walking Dumbbell Lunge — 3x8/leg · *long steps, back knee kisses floor*
-- [ ] B2: Leg Press — 3x10 (60s) · *deep, heels down, no knee lock*
+- [ ] A: **Back Squat** (HEAVY SQUAT slot) — 4x6 (2 min) · **Top set:** — lbs x — reps *(last back squat: 135x8 on 9/15 — own 6s at 145-155)*
+    - *Brace, sit between the hips, drive up*
+- [ ] B1: Front-Foot-Elevated Split Squat (DB) — 3x8/leg · *front foot on a plate*
+- [ ] B2: Hack Squat (machine) — 3x10 (60s) · *deep, controlled*
 - [ ] C: 45° Back Extension (hamstring focus) — 3x12 (60s) · *toes in, flat back, add a plate*
-- [ ] D: Sled Push — 4x20 yd (60s) · *low grip, drive the legs* [creative pick]
-- [ ] E: Standing Calf Raise (machine) — 3x12 (45s) · *full stretch, big pause*
-- [ ] Core: Cable Crunch 3x12 · Dead Bug 3x10/side
+- [ ] D: Backward Sled Drag — 4x20 yd (60s) · *walk backward, quads on fire* [creative pick]
+- [ ] E: Single-Leg Standing Calf Raise (DB) — 3x10/side (45s) · *full stretch, hard pause*
+- [ ] Core: V-Up 3x10 · Weighted Plank 3x30s
 - [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
 ## Wednesday · Core + Cardio — ~40 min
 
-- Warmup (5 min, rotates each refresh): Scap Push-Up, 90/90 Hip Switch, Thread the Needle, Dead Bug — one set each
-- Core circuit, 3 rounds (15s/60s rests): Plank Up-Down 10 · Russian Twist 12/side · Reverse Crunch 12 · V-Sit Flutter Kicks 20s
-- Cardio — 20 min steady or 4x (3 min hard / 2 min easy) on the rower · **Cardio log:** — machine · — min · — cals/distance
+- Warmup (5 min, rotates each refresh): Leg Swings, Cat-Cow, Glute Bridge (2s hold), Bird Dog — one set each
+- Core circuit, 3 rounds (15s/60s rests): Mountain Climbers 20/side · Hollow Body Rock 20s · Plank Shoulder Taps 10/side · Toe-Touch Crunch 12
+- Cardio — 20 min steady or 10x (1 min hard / 1 min easy) · **Cardio log:** — machine · — min · — cals/distance
 
-## Thursday · Upper B (Heavy Row 4x5) — ~47 min
+## Thursday · Upper B (Chin-Up 4x6-8) — ~47 min
 
-- [ ] A: **Chest-Supported Row (T-bar or machine)** (HEAVY PULL slot) — 4x5 (90s) · **Top set:** — lbs x — reps *(last: 160x8 on 12/5 — PR, beat it)*
-    - *Chest glued to the pad, pull to lower ribs, no body English*
-- [ ] B: Chin-Up — 3 x max reps (60s) · *1 in the tank* *(write the reps down this time!)*
-- [ ] C: Arnold Press (seated) — 3x8-10 (60s) · *rotate out as you press*
-- [ ] D1: Face Pull (rope, high cable) — 3x15 · *to the nose, elbows high*
-- [ ] D2: Dumbbell Shrug with 3s Top Hold — 3x12 (45s) · *full 3-count squeeze* [trap slot]
-- [ ] E1: Weighted Push-Up (plate on back) — 3x12 · *chest to an inch off the floor*
-- [ ] E2: Spider Curl (EZ bar on incline bench) — 3x10 (45s) · *chest on pad, strict*
-- [ ] Core: Cable Woodchop (low-to-high) 3x10/side · Stir-the-Pot Plank 3x8 circles/side
+- [ ] A: **Chin-Up** (HEAVY PULL slot) — 4x6-8 (90s) · **Top set:** +— lbs x — reps *(last: bodyweight x 5 on 9/24 — beat it, add a plate when 8s come easy)*
+    - *Full hang to chin over bar, no kipping*
+- [ ] B: Single-Arm Lat Pulldown — 3x10/side (60s) · *drive the elbow to the hip*
+- [ ] C: Barbell Overhead Press — 3x8 (60s) · *standing, glutes tight, head through*
+- [ ] D1: Single-Arm Cable Rear-Delt Fly — 3x12/side · *sweep across and back*
+- [ ] D2: Cable Upright Row — 3x12 (45s) · *wide grip, elbows lead* [trap slot]
+- [ ] E1: Cable Fly — 3x12 · *hug a barrel, squeeze*
+- [ ] E2: Reverse-Grip EZ-Bar Curl — 3x10 (45s) · *palms down, controlled*
+- [ ] Core: Hanging Knee Raise w/ Twist 3x8/side · Bear Hold Shoulder Taps 3x20s
 - [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
-## Friday · Lower B (Heavy Hip Thrust 4x8-10) — ~45 min
+## Friday · Lower B (RDL 4x6) — ~45 min
 
-- [ ] A: **Barbell Hip Thrust (heavy)** (HEAVY HINGE slot) — 4x8-10 (90s) · **Top set:** — lbs x — reps *(new baseline — total bar weight; start ~135-185, hip thrusts go heavy fast)*
-    - *Upper back on bench, chin tucked, full lockout and squeeze*
+- [ ] A: **Barbell Romanian Deadlift** (HEAVY HINGE slot) — 4x6 (2 min) · **Top set:** — lbs x — reps *(last RDL: 115x8 on 10/30 — load 125+)*
+    - *Hips back, bar on the thighs, stretch and stand tall*
 - [ ] B1: Kettlebell Swing — 3x12 · *hinge not squat, snap the hips*
-- [ ] B2: Med-Ball Rotational Scoop Toss — 3x6/side (60s) · *golf stance, rotate and throw hard — swing speed work* [creative pick]
-- [ ] C: Single-Leg Romanian Deadlift (DB) — 3x8/side (45s) · *soft knee, square hips*
-- [ ] D: Seated Calf Raise — 3x15 (45s) · *full stretch, hard pause*
-- [ ] Core: Waiter Carry 2x30s/side [creative pick] · Bird Dog Row (light DB) 3x8/side
+- [ ] B2: Landmine Rainbow — 3x8/side (60s) · *bar overhead, sweep side to side — golf rotation* [creative pick]
+- [ ] C: Barbell Hip Thrust — 3x10 (60s) · *full lockout, squeeze — write a number down*
+- [ ] D: Good Morning (light) — 3x10 (60s) · *soft knees, hinge till the hamstrings yell*
+- [ ] E: Standing Calf Raise (machine) — 3x12 (45s) · *full stretch, big pause*
+- [ ] Core: Farmer Carry 2x40s · Hollow Body Hold 3x20s
 - [ ] Cardio — 8 min: bike/treadmill OR EMOM (odd: 12 cal bike · even: 10 bodyweight squats) · **Cardio log:** — machine/EMOM · — min · — cals/distance
 
 ## Saturday · Core + Cardio (optional 2nd session) — ~40 min
 
-Same as Wednesday: mini warmup, then 3 rounds of Plank Up-Down 10 ·
-Russian Twist 12/side · Reverse Crunch 12 · V-Sit Flutter Kicks 20s, then 20 min cardio.
+Same as Wednesday: mini warmup, then 3 rounds of Mountain Climbers 20/side ·
+Hollow Body Rock 20s · Plank Shoulder Taps 10/side · Toe-Touch Crunch 12, then 20 min cardio (log it).
 
 ---
 
-## Deload Protocol (if needed mid-Peak: joints/WHOOP say so)
+## Deload Protocol (if needed: joints/WHOOP say so)
 
 | Adjustment | How |
 |------------|-----|
@@ -162,13 +163,11 @@ in the same time, same machine. Append-only; carries over across refreshes.*
 
 ## Update Cadence
 
-The WARMUP (trimmed to ~7 min on 2026-11-26: 3 thoracic drills + 4
-double-duty rotating moves) rotates WEEKLY (Sunday nights): the thoracic
-block stays the permanent first section, its drills rotate from a
-thoracic pool, and the rotating moves rotate too (golf-mobility emphasis).
-Biweekly Sunday refreshes
-rotate the accessories, core, and heavy-slot variations (within their
-pattern pools); the phase scheme is set by the plan. Accessory picks
-bias toward not-yet-programmed movements (Grant, 11/21).
-The refresh updates the Notion day sub-pages first, then this file.
-Weekly history: `logs/weekly-log.md`. The plan: `PLAN.md`.
+The WARMUP (~7 min: 3 thoracic drills + 4 double-duty rotating moves)
+rotates WEEKLY (Sunday nights). Biweekly Sunday-evening refreshes rotate
+the heavy-slot variations, accessories, core, the Wed/Sat circuit and
+its mini warmup; accessory picks bias toward not-yet-programmed
+movements (Grant, 11/21). NEW WORKOUTS ALWAYS SHIP ON SCHEDULE — end-of-
+run reviews are delivered alongside a fresh cycle, never instead of one
+(lesson of 12/7). The refresh updates the Notion day sub-pages first,
+then this file. Weekly history: `logs/weekly-log.md`. The plan: `PLAN.md`.

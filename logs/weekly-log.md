@@ -582,3 +582,14 @@ Sunday-night recap).*
 
 **BLOCK CLOSED.** 12-week lift tally: 2,3,2,2,1,3,2,1,2,2,3,2 —
 0 perfect, 3 saved, avg 2.1/4. Full review in the end-of-block report.
+
+---
+
+## 2026-12-07 — SECOND BLOCK STARTS (8-week run, Dec 7 → Feb 1)
+
+New cycle shipped Monday morning (a day late — the end-of-block review
+paused the rotation Sunday; rule going forward: new workouts always ship
+on schedule, reviews ride alongside). Slots return to the September
+lifts for direct comparison: Barbell Bench (beat 155x4), Back Squat
+(beat 135x8), Chin-Up (beat BW x5), RDL (load 125). Accessories ~90%
+new. Phases: wks 1-2 baseline 4x6 · 3-6 build · 7-8 peak.
