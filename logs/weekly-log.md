@@ -593,3 +593,30 @@ on schedule, reviews ride alongside). Slots return to the September
 lifts for direct comparison: Barbell Bench (beat 155x4), Back Squat
 (beat 135x8), Chin-Up (beat BW x5), RDL (load 125). Accessories ~90%
 new. Phases: wks 1-2 baseline 4x6 · 3-6 build · 7-8 peak.
+
+---
+
+## Week ending 2026-12-13 — WEEK 1 OF 8 (second run) · Baseline phase
+
+**Scoreboard: Week 1 of 8 · Baseline (4x6) · Lifts 3/4 — SAVED ·
+Core/Cardio 0/1-2 · streak: 1**
+
+| Day | Completed | Skipped | Completion |
+|-----|-----------|---------|------------|
+| Mon · Upper A | BARBELL BENCH 135x6 logged, incline DB, Meadows rows (debut ✓), laterals, hammers, close-grip, leg raises, cardio | Plank pull-through | 8/9 (89%) |
+| Tue · Lower A | — | Everything | 0/9 |
+| Wed · Core+Cardio | — | Everything | 0/5 |
+| Thu · Upper B | Chins, pulldowns, OHP, rear delts, upright rows, flys, curls, both core | Cardio | 9/10 (90%) |
+| Fri · Lower B | RDL, KB swings, hip thrusts, good mornings, calves, hollow holds | Landmine rainbow, carries, cardio | 7/10 (70%) |
+| Sat · Core+Cardio (opt) | — | — | not done |
+
+**Top set:** Barbell Bench **135x6** (12/8) — first entry of the new
+run; September reference is 155x4. Add 5-10 lbs when all 4x6 are clean.
+
+**User note (Fri page, under Good Mornings):** "Feel cold water so I
+don't injure myself" — Grant flagging injury caution on good mornings;
+keep them light, watch this exercise as a preference signal.
+
+**Patterns:** Opens the run exactly like a good week — 3 lifting days
+with a number written down. Tuesday missed again (its 7th miss in 9
+weeks). Core/cardio 0 this week.

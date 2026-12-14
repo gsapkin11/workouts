@@ -33,21 +33,21 @@ baseline 4x6 · wks 3-6 build 4x4-6 · wks 7-8 peak heavy 3-5.
 ## WARMUP (~7 min — thoracic block of 3 first, then 4 double-duty rotating moves; everything rotates WEEKLY, golf-mobility emphasis)
 
 **THORACIC BLOCK (every week, do first — drills rotate weekly; gentle range, never into sharp pain):**
-- [ ] Wall-Supported T-Spine Extension — 8 slow reps · *hands on wall, drop chest through, hold 2s*
-- [ ] Foam Roller Angels — 10 slow sweeps · *lie lengthwise on roller, arms sweep hips to overhead*
-- [ ] Thread the Needle with Hold — 20s/side · *arm slides under and through, breathe*
+- [ ] Seated Chair T-Spine Extension — 8 slow reps · *hands behind head, arch over the backrest*
+- [ ] Quadruped Extension-Rotation — 6/side · *elbow to opposite wrist, rotate open to ceiling*
+- [ ] Prayer Stretch on Bench — 30s · *elbows on bench, chest drops through*
 
 **Rotating moves (4, each covers double duty):**
-- [ ] Band Pull-Apart — 15 · *pull band to chest, squeeze blades* (shoulders, posture)
-- [ ] Spiderman Lunge with T-Rotation — 5/side · *hand inside foot, rotate up* (hips + hamstrings + t-rotation — golf)
-- [ ] Lateral Lunge — 6/side · *sit into one hip, other leg straight* (quads, adductors)
-- [ ] Fire Hydrant — 10/side · *knee out to the side, hips level* (glutes, hip rotation)
+- [ ] Wall Angel — 10 · *goalpost arms, slide on the wall* (shoulders, chest, posture)
+- [ ] World's Greatest Stretch — 4/side · *lunge, rotate up, rock back* (hips + hamstrings + t-rotation — golf)
+- [ ] Deep Squat Pry — 30s · *bottom of squat, elbows push knees out* (quads, adductors)
+- [ ] Glute Bridge (2s hold) — 10 · *squeeze 2 full counts at top* (glutes, hamstrings)
 
 ---
 
 ## Monday · Upper A (Barbell Bench 4x6) — ~45 min
 
-- [ ] A: **Barbell Bench Press** (HEAVY PRESS slot) — 4x6 (2 min) · **Top set:** — lbs x — reps *(last barbell bench: 155x4 on 9/14 — own 6s at 135-145)*
+- [ ] A: **Barbell Bench Press** (HEAVY PRESS slot) — 4x6 (2 min) · **Top set:** — lbs x — reps *(last: 135x6 on 12/8 — add 5-10 lbs when all 4x6 are clean)*
     - *Bar to mid-chest, touch and drive, 2 in the tank*
 - [ ] B1: Incline Dumbbell Press — 3x10 · *30° bench, deep stretch*
 - [ ] B2: Meadows Row (landmine) — 3x10/side (60s) · *row the sleeve to the hip* [creative pick]
@@ -95,7 +95,7 @@ baseline 4x6 · wks 3-6 build 4x4-6 · wks 7-8 peak heavy 3-5.
 - [ ] B1: Kettlebell Swing — 3x12 · *hinge not squat, snap the hips*
 - [ ] B2: Landmine Rainbow — 3x8/side (60s) · *bar overhead, sweep side to side — golf rotation* [creative pick]
 - [ ] C: Barbell Hip Thrust — 3x10 (60s) · *full lockout, squeeze — write a number down*
-- [ ] D: Good Morning (light) — 3x10 (60s) · *soft knees, hinge till the hamstrings yell*
+- [ ] D: Good Morning (light) — 3x10 (60s) · *soft knees, hinge till the hamstrings yell* *(Grant flagged injury caution 12/7 — stay LIGHT, swap out if it ever feels sketchy)*
 - [ ] E: Standing Calf Raise (machine) — 3x12 (45s) · *full stretch, big pause*
 - [ ] Core: Farmer Carry 2x40s · Hollow Body Hold 3x20s
 - [ ] Cardio — 8 min: bike/treadmill OR EMOM (odd: 12 cal bike · even: 10 bodyweight squats) · **Cardio log:** — machine/EMOM · — min · — cals/distance
@@ -147,6 +147,7 @@ weight.*
 | 2026-11-10 | Incline Barbell Bench Press | 135 lbs x 4 reps | Week 9 — +20 lbs over 9/28 baseline (entered as "4 x 135", fields transposed) |
 | 2026-11-16 | Incline Barbell Bench Press | 115 lbs x 5 reps | Week 10 — dropped from 135x4 to own all 5x5 sets clean |
 | 2026-12-05 | Chest-Supported Row | 160 lbs x 8 reps | Week 12 — +2 reps over 10/19 baseline (160x6); final PR of the block |
+| 2026-12-08 | Barbell Bench Press | 135 lbs x 6 reps | Run 2 week 1 — first bench log since 9/14 (155x4); 4x6 baseline |
 
 ---
 
