@@ -620,3 +620,29 @@ keep them light, watch this exercise as a preference signal.
 **Patterns:** Opens the run exactly like a good week — 3 lifting days
 with a number written down. Tuesday missed again (its 7th miss in 9
 weeks). Core/cardio 0 this week.
+
+---
+
+## Week ending 2026-12-20 — WEEK 2 OF 8 (second run) · Baseline phase
+
+**Scoreboard: Week 2 of 8 · Baseline (4x6) · Lifts 1/4 — MISSED ·
+Core/Cardio 0/1-2 · streak: none**
+
+*Snapshot taken by the Dec 20-21 biweekly refresh (pages then reset for
+the weeks 3-4 BUILD program).*
+
+| Day | Completed | Skipped | Completion |
+|-----|-----------|---------|------------|
+| Mon · Upper A | BENCH 135x8 (+2 reps over 12/8), all accessories, leg raises, cardio | Plank pull-through | 8/9 (89%) |
+| Tue · Lower A | — | Everything | 0/9 |
+| Wed · Core+Cardio | — | Everything | 0/5 |
+| Thu · Upper B | — | Everything | 0/10 |
+| Fri · Lower B | — | Everything | 0/10 |
+| Sat · Core+Cardio (opt) | — | — | not done |
+
+**Top set:** Barbell Bench **135x8** (12/15) — up from 135x6 the week
+before; all sets clean → load 140-145 next bench session.
+
+**Patterns:** Monday is automatic (done ~11 of 13 weeks). Everything
+else went quiet during the holidays. Back squat left the slot with no
+new number; chin-ups and RDL never got logged this cycle.

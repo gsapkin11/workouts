@@ -1,11 +1,11 @@
 # 4-DAY LIFTING SPLIT + CORE/CARDIO — 8-WEEK RUN (second block)
 
-*Last updated: 2026-12-07 · Canonical copy lives in Notion ("💪🏽 Workouts" dashboard + one sub-page per day); this file is the version history.*
+*Last updated: 2026-12-20 · Canonical copy lives in Notion ("💪🏽 Workouts" dashboard + one sub-page per day); this file is the version history.*
 
 **Goal:** Strength + leanness (Grant, 11/26) — beat the September numbers, same body weight, more definition
-**The run:** Mon 2026-12-07 → Sun 2027-02-01 · Mon Upper A · Tue Lower A · Wed Core/Cardio · Thu Upper B · Fri Lower B · Sat Core/Cardio (optional 2nd) · Sun rest | ~45 min per session
+**The run:** Mon 2026-12-07 → Sun 2027-01-31 · Mon Upper A · Tue Lower A · Wed Core/Cardio · Thu Upper B · Fri Lower B · Sat Core/Cardio (optional 2nd) · Sun rest | ~45 min per session
 **Scoring:** 4 lifts = perfect week · 3 = saved week · legs never slip twice in a row · Core/Cardio target 1-2x
-**Phase:** Weeks 1-2 · BASELINE — 4x6 with 2 in the tank (chin-ups 4x6-8); log all four top sets
+**Phase:** Weeks 3-4 · BUILD — 4x4-6 on the heavy slots (pulldown 4x6-8); hit 6s, add weight
 
 **Notion structure:** main page = minimal tab list (one italic phase line + page tabs) with child pages per weekday plus Warmup and The 12-Week Plan.
 
@@ -15,95 +15,91 @@
 
 | Day | Slot | Current variation | Rotation pool |
 |-----|------|-------------------|---------------|
-| Mon | PRESS | Barbell Bench Press | flat/incline barbell, DB bench |
-| Tue | SQUAT (back-rack only) | Back Squat | back, box, pause, tempo squat |
-| Thu | PULL | Chin-Up (4x6-8) | chin-up, heavy lat pulldown, chest-supported row |
-| Fri | HINGE | Barbell RDL | RDL, trap bar deadlift, heavy hip thrust |
+| Mon | PRESS | Incline Barbell Bench Press | flat/incline barbell, DB bench |
+| Tue | SQUAT (back-rack only) | Box Squat | back, box, pause, tempo squat |
+| Thu | PULL | Heavy Lat Pulldown (4x6-8) | chin-up, heavy lat pulldown, chest-supported row |
+| Fri | HINGE | Trap Bar Deadlift | RDL, trap bar deadlift, heavy hip thrust |
 
-All four slots open the run on their ORIGINAL September lifts, so every
-top set is a direct shot at a block-1 number: bench 155x4 (9/14), back
-squat 135x8 (9/15), chin-up BW x5 (9/24), RDL 115x8 (twice — load 125).
-Accessories are almost entirely new (novelty rule, 11/21): Meadows rows,
-close-grip bench, hack squats, backward sled drags, single-arm pulldowns,
-OHP, cable flys, landmine rainbows, good mornings. Phases: wks 1-2
-baseline 4x6 · wks 3-6 build 4x4-6 · wks 7-8 peak heavy 3-5.
+Rotation notes: incline returns at 4x4-6 (last 135x4 on 11/10; flat
+bench just moved 135x8). Box squat returns vs its 155x6. Pulldown and
+trap bar STILL need first logged numbers — third time in the slots.
+GOOD MORNINGS CUT (Grant's injury-caution note 12/7); cable
+pull-through back in. Sleds cut (skipped 3 straight appearances).
+New this cycle: Pendlay rows, Zottman curls, goblet squats, step-ups,
+machine shoulder press, trap bar shrugs [trap slot], preacher curls,
+cable rotational chop [creative golf], renegade rows, weighted dead bugs.
 
 ---
 
 ## WARMUP (~7 min — thoracic block of 3 first, then 4 double-duty rotating moves; everything rotates WEEKLY, golf-mobility emphasis)
 
 **THORACIC BLOCK (every week, do first — drills rotate weekly; gentle range, never into sharp pain):**
-- [ ] Seated Chair T-Spine Extension — 8 slow reps · *hands behind head, arch over the backrest*
-- [ ] Quadruped Extension-Rotation — 6/side · *elbow to opposite wrist, rotate open to ceiling*
-- [ ] Prayer Stretch on Bench — 30s · *elbows on bench, chest drops through*
+- [ ] Foam Roller T-Spine Extension — 8 slow reps · *extend over it at 2-3 spots*
+- [ ] Peanut/Tennis-Ball T-Spine Press (TPI) — 30s at 3-4 spots · *gentle crunch-and-extend*
+- [ ] Side-Lying Windmill — 6/side · *knees stacked, top arm sweeps a full circle*
 
 **Rotating moves (4, each covers double duty):**
-- [ ] Wall Angel — 10 · *goalpost arms, slide on the wall* (shoulders, chest, posture)
-- [ ] World's Greatest Stretch — 4/side · *lunge, rotate up, rock back* (hips + hamstrings + t-rotation — golf)
-- [ ] Deep Squat Pry — 30s · *bottom of squat, elbows push knees out* (quads, adductors)
-- [ ] Glute Bridge (2s hold) — 10 · *squeeze 2 full counts at top* (glutes, hamstrings)
+- [ ] Prone Y-T-W — 8 each · *thumbs up, squeeze between blades* (shoulders, posture)
+- [ ] Walking Lunge with Twist — 6/side · *rotate over the front leg* (quads + hips + t-rotation — golf)
+- [ ] Inchworm Walkout — 6 · *walk hands to plank and back* (hamstrings, core)
+- [ ] Banded Lateral Walk — 10/side · *band above knees, step sideways* (glutes, hips)
 
 ---
 
-## Monday · Upper A (Barbell Bench 4x6) — ~45 min
+## Monday · Upper A (Incline Bench 4x4-6) — ~45 min
 
-- [ ] A: **Barbell Bench Press** (HEAVY PRESS slot) — 4x6 (2 min) · **Top set:** — lbs x — reps *(last: 135x6 on 12/8 — add 5-10 lbs when all 4x6 are clean)*
-    - *Bar to mid-chest, touch and drive, 2 in the tank*
-- [ ] B1: Incline Dumbbell Press — 3x10 · *30° bench, deep stretch*
-- [ ] B2: Meadows Row (landmine) — 3x10/side (60s) · *row the sleeve to the hip* [creative pick]
-- [ ] C1: Machine Lateral Raise — 3x12-15 · *slow up, slower down*
-- [ ] C2: Hammer Curl — 3x10 (45s) · *neutral grip, elbows pinned*
-- [ ] D: Close-Grip Bench Press — 3x8 (60s) · *elbows tucked, triceps press*
-- [ ] Core: Hanging Leg Raise 3x10 · Plank Pull-Through 3x8/side
+- [ ] A: **Incline Barbell Bench Press** (HEAVY PRESS slot) — 4x4-6 (2 min) · **Top set:** — lbs x — reps *(last incline: 135x4 on 11/10 — 4-6s at 130-140)*
+- [ ] B1: Flat Dumbbell Bench Press — 3x10 · *(50-55s)*
+- [ ] B2: Pendlay Row — 3x8 (60s) · *bar dead on floor each rep, explode to sternum*
+- [ ] C1: Paused DB Lateral Raise — 3x12 · *2s hold at top*
+- [ ] C2: Zottman Curl — 3x10 (45s) · *curl palms up, lower palms down*
+- [ ] D: Single-Arm Overhead DB Extension — 3x10/side (45s)
+- [ ] Core: Pallof Press 3x10/side · Renegade Row 3x8/side
 - [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
-## Tuesday · Lower A (Back Squat 4x6) — ~45 min
+## Tuesday · Lower A (Box Squat 4x4-6) — ~45 min
 
-- [ ] A: **Back Squat** (HEAVY SQUAT slot) — 4x6 (2 min) · **Top set:** — lbs x — reps *(last back squat: 135x8 on 9/15 — own 6s at 145-155)*
-    - *Brace, sit between the hips, drive up*
-- [ ] B1: Front-Foot-Elevated Split Squat (DB) — 3x8/leg · *front foot on a plate*
-- [ ] B2: Hack Squat (machine) — 3x10 (60s) · *deep, controlled*
-- [ ] C: 45° Back Extension (hamstring focus) — 3x12 (60s) · *toes in, flat back, add a plate*
-- [ ] D: Backward Sled Drag — 4x20 yd (60s) · *walk backward, quads on fire* [creative pick]
-- [ ] E: Single-Leg Standing Calf Raise (DB) — 3x10/side (45s) · *full stretch, hard pause*
-- [ ] Core: V-Up 3x10 · Weighted Plank 3x30s
+- [ ] A: **Box Squat** (HEAVY SQUAT slot) — 4x4-6 (2 min) · **Top set:** — lbs x — reps *(last box squat: 155x6 on 9/30 — 4-6s at 160-170)*
+- [ ] B1: Goblet Squat (heavy, 3s descent) — 3x10
+- [ ] B2: Dumbbell Step-Up — 3x8/leg (60s) · *knee-height box*
+- [ ] C: 45° Back Extension (hamstring focus) — 3x12 (60s) · *the proven keeper*
+- [ ] D: Leg Extension — 3x12 (45s)
+- [ ] E: Standing Calf Raise (machine) — 3x12 (45s)
+- [ ] Core: V-Up 3x10 · Side Plank 3x30s/side
 - [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
 ## Wednesday · Core + Cardio — ~40 min
 
-- Warmup (5 min, rotates each refresh): Leg Swings, Cat-Cow, Glute Bridge (2s hold), Bird Dog — one set each
-- Core circuit, 3 rounds (15s/60s rests): Mountain Climbers 20/side · Hollow Body Rock 20s · Plank Shoulder Taps 10/side · Toe-Touch Crunch 12
-- Cardio — 20 min steady or 10x (1 min hard / 1 min easy) · **Cardio log:** — machine · — min · — cals/distance
+- Warmup (5 min, rotates): Band Pull-Apart, Standing Hip Circles, Walking Toe Touch, Dead Bug
+- Circuit, 3 rounds: Lying Leg Raise 12 · Side Plank Hip Dip 10/side · Plank Reach 8/side · Seated In-and-Out 12
+- Cardio — 20 min steady or 10x (1 hard/1 easy) · **Cardio log:** — machine · — min · — cals/distance
 
-## Thursday · Upper B (Chin-Up 4x6-8) — ~47 min
+## Thursday · Upper B (Heavy Pulldown 4x6-8) — ~47 min
 
-- [ ] A: **Chin-Up** (HEAVY PULL slot) — 4x6-8 (90s) · **Top set:** +— lbs x — reps *(last: bodyweight x 5 on 9/24 — beat it, add a plate when 8s come easy)*
-    - *Full hang to chin over bar, no kipping*
-- [ ] B: Single-Arm Lat Pulldown — 3x10/side (60s) · *drive the elbow to the hip*
-- [ ] C: Barbell Overhead Press — 3x8 (60s) · *standing, glutes tight, head through*
-- [ ] D1: Single-Arm Cable Rear-Delt Fly — 3x12/side · *sweep across and back*
-- [ ] D2: Cable Upright Row — 3x12 (45s) · *wide grip, elbows lead* [trap slot]
-- [ ] E1: Cable Fly — 3x12 · *hug a barrel, squeeze*
-- [ ] E2: Reverse-Grip EZ-Bar Curl — 3x10 (45s) · *palms down, controlled*
-- [ ] Core: Hanging Knee Raise w/ Twist 3x8/side · Bear Hold Shoulder Taps 3x20s
+- [ ] A: **Lat Pulldown (heavy, wide grip)** (HEAVY PULL slot) — 4x6-8 (75s) · **Top set:** — lbs x — reps *(never logged — set the baseline)*
+- [ ] B: Chin-Up — 3 x max (60s) · *write the reps down*
+- [ ] C: Machine Shoulder Press — 3x10 (60s)
+- [ ] D1: Reverse Pec Deck — 3x15
+- [ ] D2: Trap Bar Shrug — 3x12 (45s) [trap slot]
+- [ ] E1: Incline Machine Press — 3x10
+- [ ] E2: EZ-Bar Preacher Curl — 3x10 (45s)
+- [ ] Core: Cable Woodchop (high-to-low) 3x10/side · Plank w/ Alternating Leg Lift 3x8/side
 - [ ] Cardio — 8 min · **Cardio log:** — machine · — min · — cals/distance
 
-## Friday · Lower B (RDL 4x6) — ~45 min
+## Friday · Lower B (Trap Bar DL 4x4-6) — ~45 min
 
-- [ ] A: **Barbell Romanian Deadlift** (HEAVY HINGE slot) — 4x6 (2 min) · **Top set:** — lbs x — reps *(last RDL: 115x8 on 10/30 — load 125+)*
-    - *Hips back, bar on the thighs, stretch and stand tall*
-- [ ] B1: Kettlebell Swing — 3x12 · *hinge not squat, snap the hips*
-- [ ] B2: Landmine Rainbow — 3x8/side (60s) · *bar overhead, sweep side to side — golf rotation* [creative pick]
-- [ ] C: Barbell Hip Thrust — 3x10 (60s) · *full lockout, squeeze — write a number down*
-- [ ] D: Good Morning (light) — 3x10 (60s) · *soft knees, hinge till the hamstrings yell* *(Grant flagged injury caution 12/7 — stay LIGHT, swap out if it ever feels sketchy)*
-- [ ] E: Standing Calf Raise (machine) — 3x12 (45s) · *full stretch, big pause*
-- [ ] Core: Farmer Carry 2x40s · Hollow Body Hold 3x20s
-- [ ] Cardio — 8 min: bike/treadmill OR EMOM (odd: 12 cal bike · even: 10 bodyweight squats) · **Cardio log:** — machine/EMOM · — min · — cals/distance
+- [ ] A: **Trap Bar Deadlift** (HEAVY HINGE slot) — 4x4-6 (2 min) · **Top set:** — lbs x — reps *(never logged — set the baseline, ~155-185)*
+- [ ] B1: Kettlebell Swing — 3x12
+- [ ] B2: Cable Rotational Chop (power) — 3x8/side (60s) · *golf stance, rip it across* [creative pick]
+- [ ] C: Barbell Hip Thrust — 3x10 (60s) · *write a number down*
+- [ ] D: Cable Pull-Through — 3x12 (45s) · *(good mornings cut — injury caution)*
+- [ ] E: Seated Calf Raise — 3x15 (45s)
+- [ ] Core: Farmer Carry 2x40s · Weighted Dead Bug 3x10/side
+- [ ] Cardio — 8 min or EMOM · **Cardio log:** — machine/EMOM · — min · — cals/distance
 
 ## Saturday · Core + Cardio (optional 2nd session) — ~40 min
 
-Same as Wednesday: mini warmup, then 3 rounds of Mountain Climbers 20/side ·
-Hollow Body Rock 20s · Plank Shoulder Taps 10/side · Toe-Touch Crunch 12, then 20 min cardio (log it).
+Same as Wednesday.
 
 ---
 
@@ -148,6 +144,7 @@ weight.*
 | 2026-11-16 | Incline Barbell Bench Press | 115 lbs x 5 reps | Week 10 — dropped from 135x4 to own all 5x5 sets clean |
 | 2026-12-05 | Chest-Supported Row | 160 lbs x 8 reps | Week 12 — +2 reps over 10/19 baseline (160x6); final PR of the block |
 | 2026-12-08 | Barbell Bench Press | 135 lbs x 6 reps | Run 2 week 1 — first bench log since 9/14 (155x4); 4x6 baseline |
+| 2026-12-15 | Barbell Bench Press | 135 lbs x 8 reps | Run 2 week 2 — +2 reps in a week; all sets clean, load 140-145 next |
 
 ---
 
@@ -168,7 +165,6 @@ The WARMUP (~7 min: 3 thoracic drills + 4 double-duty rotating moves)
 rotates WEEKLY (Sunday nights). Biweekly Sunday-evening refreshes rotate
 the heavy-slot variations, accessories, core, the Wed/Sat circuit and
 its mini warmup; accessory picks bias toward not-yet-programmed
-movements (Grant, 11/21). NEW WORKOUTS ALWAYS SHIP ON SCHEDULE — end-of-
-run reviews are delivered alongside a fresh cycle, never instead of one
-(lesson of 12/7). The refresh updates the Notion day sub-pages first,
-then this file. Weekly history: `logs/weekly-log.md`. The plan: `PLAN.md`.
+movements. NEW WORKOUTS ALWAYS SHIP ON SCHEDULE — reviews ride
+alongside, never instead. The refresh updates Notion first, then this
+file. Weekly history: `logs/weekly-log.md`. The plan: `PLAN.md`.
