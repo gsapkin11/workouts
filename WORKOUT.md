@@ -34,15 +34,15 @@ cable rotational chop [creative golf], renegade rows, weighted dead bugs.
 ## WARMUP (~7 min — thoracic block of 3 first, then 4 double-duty rotating moves; everything rotates WEEKLY, golf-mobility emphasis)
 
 **THORACIC BLOCK (every week, do first — drills rotate weekly; gentle range, never into sharp pain):**
-- [ ] Foam Roller T-Spine Extension — 8 slow reps · *extend over it at 2-3 spots*
-- [ ] Peanut/Tennis-Ball T-Spine Press (TPI) — 30s at 3-4 spots · *gentle crunch-and-extend*
-- [ ] Side-Lying Windmill — 6/side · *knees stacked, top arm sweeps a full circle*
+- [ ] Wall-Supported T-Spine Extension — 8 slow reps · *hands on wall, drop chest through, hold 2s*
+- [ ] Foam Roller Angels — 10 slow sweeps · *arms sweep hips to overhead on the roller*
+- [ ] Thread the Needle with Hold — 20s/side · *arm slides under and through, breathe*
 
 **Rotating moves (4, each covers double duty):**
-- [ ] Prone Y-T-W — 8 each · *thumbs up, squeeze between blades* (shoulders, posture)
-- [ ] Walking Lunge with Twist — 6/side · *rotate over the front leg* (quads + hips + t-rotation — golf)
-- [ ] Inchworm Walkout — 6 · *walk hands to plank and back* (hamstrings, core)
-- [ ] Banded Lateral Walk — 10/side · *band above knees, step sideways* (glutes, hips)
+- [ ] Scap Push-Up — 10 · *pinch and spread the blades only* (shoulders, chest)
+- [ ] Spiderman Lunge with T-Rotation — 5/side · *hand inside foot, rotate up* (hips + hamstrings + t-rotation — golf)
+- [ ] Cossack Squat — 6/side · *sink over one leg, other straight* (quads, adductors)
+- [ ] Single-Leg Glute Bridge — 8/side · *hips level, squeeze at top* (glutes)
 
 ---
 

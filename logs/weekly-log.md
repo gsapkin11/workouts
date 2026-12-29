@@ -646,3 +646,28 @@ before; all sets clean → load 140-145 next bench session.
 **Patterns:** Monday is automatic (done ~11 of 13 weeks). Everything
 else went quiet during the holidays. Back squat left the slot with no
 new number; chin-ups and RDL never got logged this cycle.
+
+---
+
+## Week ending 2026-12-27 — WEEK 3 OF 8 (second run) · Build phase · Christmas week
+
+**Scoreboard: Week 3 of 8 · Build (4x4-6) · Lifts 2/4 — MISSED ·
+Core/Cardio 0/1-2 · streak: none**
+
+| Day | Completed | Skipped | Completion |
+|-----|-----------|---------|------------|
+| Mon · Upper A | EVERYTHING — 9/9 (100%) 🏆 incline bench, Pendlay rows (debut), Zottman curls, renegade rows | — | 9/9 |
+| Tue · Lower A | Goblet squats (debut), back ext, leg ext, calves, V-ups | Box squat, step-ups, side plank, cardio | 5/9 (56%) — counted |
+| Wed · Core+Cardio | — | Everything | 0/5 |
+| Thu · Upper B | — | Everything | 0/10 |
+| Fri · Lower B | — | Everything | 0/10 |
+| Sat · Core+Cardio (opt) | — | — | not done |
+
+**Top sets:** none written down (incline bench done Monday, unlogged).
+Christmas week — two sessions is honest holiday work; Monday was the
+run's second 100% session.
+
+**Patterns:** Monday streak intact (done every week of run 2). Tuesday
+back-to-back weeks with at least a partial. Thu/Fri went dark during
+the holidays; heavy pulldown and trap bar still unbaselined (3rd cycle
+in the slots).
